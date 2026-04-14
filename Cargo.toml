@@ -5,5 +5,5 @@ edition = "2021"
 
 [dependencies]
 sdl2 = { version = "0.37", features = ["image", "ttf"] }
-rand = "0.8.5"
+rand = "0.9.3"
 uuid = { version = "1.10.0", features = ["v4"] }
